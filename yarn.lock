@@ -306,10 +306,10 @@ mqtt-packet@^9.0.2:
     debug "^4.3.4"
     process-nextick-args "^2.0.1"
 
-mqtt@^5.17.0:
-  version "5.17.0"
-  resolved "https://registry.yarnpkg.com/mqtt/-/mqtt-5.17.0.tgz#ec69ed195aa2edbcc0d6794a81ec99532c785c6e"
-  integrity sha512-ZW1PXUkJ6EwnLHy68r6r9eHpmaSB1HEE1vA+w3PgKrto2xV/iB1eNAoaTxpgopovYlAnokkvO3b9S5NgCLGb+Q==
+mqtt@^5.18.0:
+  version "5.18.0"
+  resolved "https://registry.yarnpkg.com/mqtt/-/mqtt-5.18.0.tgz#0f941eff708b1c6e2d11a81d3534392445987563"
+  integrity sha512-Q5Xmjmc2JxsWXGZj0xJH1n/YgR5HMO0gfysrMrUQfJIQaZ4oJG3jtoa37h1jG4SbT5HZrVakOHrHTk2i2Q6ctQ==
   dependencies:
     "@types/readable-stream" "^4.0.21"
     "@types/ws" "^8.18.1"
